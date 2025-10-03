@@ -1,6 +1,4 @@
 # Environment
-.env
-.env.*
 !.env.dev
 !.env.example
 
@@ -32,3 +30,4 @@ temp/
 # Go workspace file
 go.work
 go.work.sum
+config.bat
